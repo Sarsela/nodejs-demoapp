@@ -1,0 +1,7 @@
+services:
+  app:
+    image: sardemmi/nodejs-demoapp-main
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    command: make test

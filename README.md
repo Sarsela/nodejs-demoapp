@@ -1,3 +1,5 @@
+[![Docker Build and Publish](https://github.com/Sarsela/nodejs-demoapp/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/Sarsela/nodejs-demoapp/actions/workflows/docker-publish.yml)
+
 # Node.js - Sample Web Application
 
 This is a sample Node.js web app using the Express framework and EJS templates.

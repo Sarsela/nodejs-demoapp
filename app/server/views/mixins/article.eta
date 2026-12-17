@@ -1,3 +1,0 @@
-<% it.content.split('\n').forEach((line) => { %>
-<p class="mb-4"><%= line %></p>
-<% }) %>
